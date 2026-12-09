@@ -1,0 +1,92 @@
+/* Style général */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #333;
+    text-align: center;
+    padding: 20px;
+}
+
+/* En-tête */
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+/* Conteneur principal */
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: auto;
+}
+
+/* Contrôles */
+.controls {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.stats {
+    margin-bottom: 15px;
+    font-size: 18px;
+}
+
+/* Bouton */
+.btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Grille de jeu */
+.game-board {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px auto;
+    max-width: 500px;
+}
+
+/* Cartes */
+.card {
+    height: 100px;
+    background-color: #3498db;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Cartes trouvées */
+.card.matched {
+    background-color: #2ecc71;
+}
+
+/* Adaptation mobile */
+@media (max-width: 600px) {
+    .game-board {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .card {
+        height: 80px;
+    }
+}
