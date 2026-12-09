@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jeu Memory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Jeu Memory</h1>
+        <p>Retrouvez les paires de cartes identiques !</p>
+    </header>
+
+    <main class="container">
+
+        <section class="controls">
+            <div class="stats">
+                <p>Nombre de coups : <span id="moves">0</span></p>
+            </div>
+
+            <button id="restart-btn">Nouvelle Partie</button>
+        </section>
+
+        <section id="game-board" class="game-board">
+            <!-- Les cartes seront ajoutées avec JavaScript -->
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
